@@ -13,7 +13,7 @@
 	},
 	"devDependencies": {
 		"@sveltejs/adapter-auto": "^9.0.0",
-		"@sveltejs/kit": "^3.5.0",
+		"@sveltejs/kit": "^3.5.1",
 		"@sveltejs/vite-plugin-svelte": "^7.3.3",
 		"@typescript-eslint/eslint-plugin": "^8.75.0",
 		"@typescript-eslint/parser": "^8.74.0",
